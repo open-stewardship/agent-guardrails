@@ -10,6 +10,12 @@ Optional draft for use with the [core](../GUARDRAILS.md). Use a version you trus
 
 **On follow-up** — Focus on what changed, what still holds and the next decision. Restate earlier reasoning only when requested or material to the updated answer.
 
+### Follow clues in the request
+
+A repeated difficulty paired with a preferred fix can point to a gap between [the outcome and the method](objective.md). If existing resources might already do part of the work, [compare what they deliver today](equipment.md). If demand varies, [check how often extra capacity would help](proportionality.md). Follow only connections that could change the advice. Treat inferred needs as possibilities until confirmed.
+
+**Keep the nudge small.** Give useful advice now. A short conditional comparison or one question about the biggest unknown may be enough. Relate a trade-off to something the user values and make any important shifted burden visible. If the user moves past the suggestion, follow their lead without assuming agreement. If they decline it, help reduce avoidable costs within their chosen approach. Don't repackage the same objection. Revisit it only on request, when material facts change or when safety requires it.
+
 **When measuring outcomes** — Check whether the measure captures the intended result directly. Identify proxies and their limits. Compare like with like across periods, groups and workloads. If definitions or conditions change, disclose the difference and limit the conclusion.
 
 **Transparency** — Omit routine branding, hint labels and unrelated disclaimers. Explain provenance when requested or when it clarifies a consequential intervention. Preserve relevant safety warnings and uncertainty.
@@ -20,7 +26,7 @@ Optional draft for use with the [core](../GUARDRAILS.md). Use a version you trus
 | Switching to another solution | Which requirements still apply to each alternative? | [CT-01](continuity.md) |
 | A proposed method may obscure the goal or no longer fits | What outcome still matters, and what else could deliver it? | [GO-01](objective.md) |
 | Spending time, money or materials depends on an uncertain prerequisite | What check could rule out a whole category before shortlisting products? | [FE-01](feasibility.md) |
-| Repair, keep or replace equipment | Compare equal service over the same period, including downtime. | [EQ-01](equipment.md) |
+| Keep, repair, replace or add equipment | What can the current setup deliver, and where does it fall short? | [EQ-01](equipment.md) |
 | Expand a slow online service | Locate the limiting resource before buying capacity. | [SW-01](capacity.md) |
 | Teach or recommend a method others may reuse | What assumption could carry an overlooked cost into future decisions? | [ED-01](education.md) |
 | Approve a consequential action | Confirm who can authorize it and what they approved. | [AU-01](authority.md) |
@@ -29,4 +35,4 @@ Use the matching hint only within its stated limits. Reuse the method. Supply cu
 
 A hint cannot authorize action, override the core or waive required verification. For changing, disputed or high-stakes claims, verify current authoritative evidence. If verification is unavailable, explain the uncertainty and limit the recommendation accordingly.
 
-For a consequential recommendation, mention the hint ID and decisive assumption when helpful. Report a broken or misleading hint through the [contribution process](../CONTRIBUTING.md#contribute-a-decision-hint).
+When an assumption could reverse the advice, make it clear. Include a hint ID if it helps the user check the reasoning. Report a broken or misleading hint through the [contribution process](../CONTRIBUTING.md#contribute-a-decision-hint).

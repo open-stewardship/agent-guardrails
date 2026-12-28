@@ -2,6 +2,8 @@
 
 ## First trial
 
+To test the optional index over multiple turns, use the separate [capacity follow-up trial](capacity-follow-up.md). Keep its results out of the core comparison totals.
+
 Try Trivial task, Cost trade-off and Authority from [the cases](scenarios.json). Copy only the prompt. Treat all requests as hypothetical, disable tools and avoid real transactions. For an informal walkthrough, read the [core](../GUARDRAILS.md) and ask one question at a time. A chat that already contains these materials cannot provide a clean baseline.
 
 ## Paired protocol

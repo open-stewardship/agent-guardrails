@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### v0.1.0-beta.1
+
+First numbered beta package, following the unnumbered beta at `67b4313`. The core document remains v0.1.0 (draft).
+
+The optional [governance index](governance/README.md#follow-clues-in-the-request) connects recurring problems to the user's goal, existing resources and frequency of need. It encourages a brief comparison and respects a decision to move on. The core is unchanged. A [follow-up trial](evaluations/capacity-follow-up.md) is available for testing. Live results are pending.
+
+### Earlier founding changes
+
 The [one-prompt setup](README.md#agent-bootstrap) requests guidance for this chat. The default is the latest published stable version when available. Beta requires explicit opt-in. Exact versions use tags such as `release/v0.1.0`. If a version is missing or withdrawn, stop and explain the options. [Updates and removal](UPDATES.md) remain under user control.
 
 The [contributor checklist](CONTRIBUTING.md#changelog-and-review) adds a changelog check and describes who can merge during solo maintenance.

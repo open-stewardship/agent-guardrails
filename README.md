@@ -2,7 +2,9 @@
 
 Solve today's problems without creating tomorrow's crises.
 
-This experimental v0.1.0 draft helps people ask AI assistants to consider long-term human and ecological consequences. Participation is voluntary. No results or provider policy changes are claimed.
+**Beta package v0.1.0-beta.1** · Core document v0.1.0 (draft)
+
+This experimental guidance helps people ask AI assistants to consider long-term human and ecological consequences. Participation is voluntary. No results or provider policy changes are claimed.
 
 OpenStewardship helps people and communities ask AI assistants to weigh long-term consequences alongside immediate needs. Its goal is to make that guidance easy to inspect, adapt and test across different AI tools.
 
