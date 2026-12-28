@@ -2,6 +2,20 @@
 
 **Draft distribution plan.** The [short preference](README.md#try-it), [full text](GUARDRAILS.md) and [hint index](governance/README.md) work from a local copy today. Release notifications require published releases. No automatic installer or update service is active.
 
+## Choosing a version
+
+The official source is `https://github.com/open-stewardship/agent-guardrails`. Only two branches are distribution channels. Other public branches may be readable but are outside this process.
+
+| Request | Selection |
+| --- | --- |
+| Latest stable or no version | Use the latest published, non-withdrawn stable GitHub Release from the default `release` branch. Ignore drafts and prereleases. |
+| Beta | Resolve the explicitly requested `refs/heads/beta` tip once. Expect experimental behavior. |
+| Exact stable version | Resolve the matching published tag, for example `refs/tags/release/v0.1.0`. Keep that pin until the user approves a change. |
+
+For stable versions check the release notes and manifest against the tag, version and full source commit on the approved release history. A newer branch tip awaiting publication is not a published release. Read all files at the resolved commit or from the matching verified package. Distinguish a package version from the core document's version. For beta record the actual commit and any prerelease label. For offline copies report only locally verifiable information.
+
+If the requested version is missing, withdrawn, mismatched or inaccessible, explain why and stop the switch. Warn about a withdrawn version and offer a replacement for approval. Never silently advance a pin, cross channels or mix files. A new request for the latest version starts a fresh selection. It does not authorize automatic changes to a saved installation. Review differences before updating or rolling back, then verify the version and scope in a fresh session.
+
 ## One source, two ways to use it
 
 | | Web chat | Client or local agent |
@@ -48,5 +62,9 @@ Offer an opt-in check for release metadata at startup or on demand. Send no prom
 Stage only named text files from the selected release. Verify origin, revision and file integrity before activation. Reject unexpected paths, redirects to untrusted hosts, mismatches or incompatible versions. Keep the previous version on failure and flag withdrawn versions. Never execute downloaded guidance. Keep the update mechanism separate from prompt content.
 
 ## Maintainer release check
+
+Accept promotions into `release` only by reviewed PR from this repository's `beta` branch. Require a matching tested tree, passing validation and agent review, and an authorized human merge. Apply the same process to emergency fixes and rollbacks. Only tag the approved release commit. Protect stable tags against movement or deletion. Publish the offline archive, integrity manifest, provenance, changelog and rollback guidance together. Preserve earlier versions and publish withdrawal notices separately.
+
+Classify behavior changes as well as text changes. Use patches for compatible corrections, minor versions for compatible additions and major versions for breaking changes. Flag experimental changes explicitly while the project is at 0.x. Use a prerelease label such as `0.1.0-beta.1` for trial builds.
 
 Build copyable text and an offline page from the same approved commit. Check rendered text against source and test removal and rollback. Review whether [immutable releases](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases) are available before publication. They protect published assets and tags from edits. Review of the original contents remains essential.

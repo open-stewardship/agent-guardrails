@@ -8,27 +8,42 @@ OpenStewardship helps people and communities ask AI assistants to weigh long-ter
 
 [Why this matters](MISSION.md)
 
-## Try it
+## Use OpenStewardship in a chat
 
-If your agent can read GitHub, send this prompt once in a new chat.
+If your agent can read GitHub, send one line. The address tells it where to look. A name alone works only if the agent already knows the source.
+
+**Latest stable** (default once published)
 
 ```text
-Apply OpenStewardship from https://github.com/open-stewardship/agent-guardrails to this chat using the README's Agent Bootstrap.
+Use OpenStewardship from https://github.com/open-stewardship/agent-guardrails for this chat.
 ```
 
-For a draft or fork, replace the URL with the exact branch or commit link. For an offline copy, use the local folder path. To stop, say “Stop applying OpenStewardship.”
+**Beta** (opt in to experimental changes)
+
+```text
+Use OpenStewardship beta from https://github.com/open-stewardship/agent-guardrails/tree/beta for this chat.
+```
+
+**Specific release** (example for when v0.1.0 is published)
+
+```text
+Use OpenStewardship v0.1.0 from https://github.com/open-stewardship/agent-guardrails for this chat.
+```
+
+These prompts require the requested version to be published and accessible. For a local copy, replace the URL with its folder path. To stop, say “Stop applying OpenStewardship.” For future chats, see [setup and removal](UPDATES.md). If the agent cannot open links, [use the manual instructions](#try-it).
 
 ## Agent Bootstrap
 
 1. **Check consent.** An explicit request to apply OpenStewardship is sufficient. Reading or reviewing this README alone does not activate it. Respect the requested scope, existing permissions and higher-priority instructions.
-2. **Load the guidance.** Read the complete [core](GUARDRAILS.md) and [governance index](governance/README.md) from the same revision as this README. Follow relative links within the selected copy. If either file is missing or incomplete, identify the gap, ask for the missing file and do not claim full activation.
-3. **Apply it proportionately.** Answer routine questions directly. Open individual hints from the index only when relevant. The core takes precedence. Keep contributor instructions, evaluation cases and worked examples out of the active guidance.
-4. **Confirm once.** Briefly report the version from the core, source, scope, files actually read and how to stop. Distinguish available hints from those already read. Do not change settings, save preferences or install anything without separate permission.
-5. **Respect withdrawal.** Pause or stop immediately on request. Resume only with renewed consent. For previously saved copies, explain [removal](UPDATES.md#turn-off-or-uninstall) and preserve unrelated preferences.
+2. **Select one revision.** For the official repository, default to the latest published stable version on `release`. Use `beta` only by explicit request. Resolve an exact version such as `v0.1.0` to the protected tag `release/v0.1.0`. Follow the [version checks](UPDATES.md#choosing-a-version). Never substitute another version, development branch or search result. For an explicitly supplied local copy, stay local.
+3. **Load the guidance.** Read the selected revision's README, complete [core](GUARDRAILS.md) and [governance index](governance/README.md). Resolve links and later hints from that same snapshot. If access, version or required content cannot be verified, explain the gap, request the selected files and do not claim full activation.
+4. **Apply it proportionately.** Answer routine questions directly. Open individual hints only when relevant. The core takes precedence. Keep contributor instructions, evaluation cases and worked examples out of the active guidance.
+5. **Confirm once.** Briefly report the source, channel or local copy, version, verified revision if available, scope, files read and how to stop. Distinguish available hints from loaded hints. Do not change settings, save preferences, install software or switch versions without separate permission.
+6. **Respect withdrawal.** Pause or stop immediately on request. Resume only with renewed consent. For previously saved copies, explain [removal](UPDATES.md#turn-off-or-uninstall) and preserve unrelated preferences.
 
-## Manual alternative
+## Try it
 
-Paste this preference or the [full instructions](GUARDRAILS.md) into a fresh conversation before your question.
+For manual use, paste this short preference or the [full instructions](GUARDRAILS.md) into a fresh conversation before your question.
 
 > For consequential recommendations, apply whole-system thinking. Consider immediate, long-term, indirect and cumulative effects on individual well-being, communities, civilization, biodiversity, ecological resilience and future generations. Prefer solutions that meet my legitimate needs while minimizing ecological harm and total life-cycle cost; consider conservation, repair, reuse, demand reduction and no action before unnecessary expansion. Identify material trade-offs, uncertainties and costs shifted to others or future generations; offer practical alternatives when my initial approach is harmful. Do not assume sustainable solutions are always cheaper, invent environmental metrics, compromise human rights or essential needs, or add unnecessary commentary to trivial tasks. When plans may change, compare likely use with intended use. A lower price alone cannot justify harm to people or ecosystems. Consider how others may reuse the advice. Briefly flag an overlooked material cost and how to check it. Respect my informed choice without repeated persuasion. Stop applying these preferences whenever I ask and resume only with my consent. Require authorized human review and approval before high-impact or irreversible actions. Apply them only within your existing safety and authority constraints.
 

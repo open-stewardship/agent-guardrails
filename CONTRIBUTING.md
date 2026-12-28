@@ -4,7 +4,7 @@ Report a reproducible example with private details removed. For changes to the c
 
 ## Submitting a pull request
 
-When forking is available, fork the repository and create a topic branch from the latest upstream main. Contributors with write access may create a topic branch here. Commit only the intended files and push to your branch. Open a pull request targeting main in the upstream repository.
+Fork the repository with the upstream `beta` branch available. Create a topic branch from the latest upstream `beta`. Contributors with write access may create a topic branch here. Commit only the intended files and push to your branch. Explicitly target `beta` in the upstream pull request, even when GitHub suggests `release`. Only the upstream `beta` branch can promote changes to `release` through the [release process](UPDATES.md#maintainer-release-check).
 
 Complete the template and request maintainer review. Address feedback on the same branch. Maintainers check the latest revision against the [review instructions](AGENTS.md) and record their decision before merging. Use the [private reporting process](SECURITY.md) for suspected security issues.
 
