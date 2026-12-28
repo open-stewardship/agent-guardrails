@@ -2,6 +2,12 @@
 
 **Draft distribution plan.** The [short preference](README.md#try-it), [full text](GUARDRAILS.md) and [hint index](governance/README.md) work from a local copy today. Release notifications require published releases. No automatic installer or update service is active.
 
+## Single-file beta
+
+Use the [beta prompt](README.md#use-openstewardship-in-a-chat) after publication. Resolve the official beta tip once and use that revision throughout. For a repeatable trial the maintainer can replace `beta` in the raw file URL with the verified 40-character beta commit. A pin selects that snapshot, even after the branch advances. Never describe a historical pin as current without checking. Do not use an unmerged topic branch as a distribution channel.
+
+The [consolidated file](OPENSTEWARDSHIP.md) includes the operative README bootstrap, complete core, index and hints from one revision. It can be saved for offline use. If a client cannot retrieve or verify it, supply a verified local copy explicitly or use the [short preference](README.md#try-it) with its narrower scope. Treat an inaccessible or truncated snapshot as incomplete. For updates or rollback, review the changes and select a verified snapshot in a new chat.
+
 ## Choosing a version
 
 The official source is `https://github.com/open-stewardship/agent-guardrails`. Only two branches are distribution channels. Other public branches may be readable but are outside this process.

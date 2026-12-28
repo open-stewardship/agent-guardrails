@@ -14,6 +14,10 @@ Compare the whole PR against [Unreleased](CHANGELOG.md#unreleased) after the las
 
 During solo maintenance, only `teichfeld` may decide and personally merge into `beta`, including for their own PRs. Require a fresh independent agent review and passing source validation for the proposed merge before deciding. Record the separate founder review, exact revisions, decision and absence of a second human reviewer. Recheck after any base or head change. Wait if either check is missing or findings remain unresolved. A checklist cannot authorize a merge.
 
+## Refresh the beta snapshot
+
+When the package label, bootstrap, core, index, hints or license change, rebuild [OPENSTEWARDSHIP.md](OPENSTEWARDSHIP.md) in the same PR. Use the [assembly and verification instructions](evaluations/beta-activation.md#snapshot-parity) to compare the whole file. Review source changes first. Never edit the snapshot alone or include test prompts, client transcripts or credentials.
+
 ## Contribute a decision hint
 
 Submit one reusable decision method and a matching row in the [governance index](governance/README.md) through a topic branch and pull request. Copy the structure of [EQ-01](governance/equipment.md). Keep each index and hint under 1,000 lines, ideally short enough to scan on one screen. Split growing indexes by topic.
