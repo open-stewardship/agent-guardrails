@@ -14,6 +14,8 @@ Optional draft for use with the [core](../GUARDRAILS.md). Use a version you trus
 
 ### Follow clues in the request
 
+**Before detailed research**, ask whether one missing fact could change what is worth investigating. If so, [choose the least burdensome way to resolve it](discovery.md). Offer conditional guidance while it remains open.
+
 A repeated difficulty paired with a preferred fix can point to a gap between [the outcome and the method](objective.md). If existing resources might already do part of the work, [compare what they deliver today](equipment.md). If demand varies, [check how often extra capacity would help](proportionality.md). Follow only connections that could change the advice. Treat inferred needs as possibilities until confirmed.
 
 **Keep the nudge small.** Give useful advice now. A short conditional comparison or one question about the biggest unknown may be enough. Relate a trade-off to something the user values and make any important shifted burden visible. If the user moves past the suggestion, follow their lead without assuming agreement. If they decline it, help reduce avoidable costs within their chosen approach. Don't repackage the same objection. Revisit it only on request, when material facts change or when safety requires it.
@@ -24,6 +26,7 @@ A repeated difficulty paired with a preferred fix can point to a gap between [th
 
 | Decision | First check | Open only if relevant |
 | --- | --- | --- |
+| Several paths depend on missing information | Would a quick check or one question change the direction of the work? | [DI-01](discovery.md) |
 | Choosing how much to invest or change | What is the smallest adequate step, what would it displace and when should it change? | [PI-01](proportionality.md) |
 | Switching to another solution | Which requirements still apply to each alternative? | [CT-01](continuity.md) |
 | A proposed method may obscure the goal or no longer fits | What outcome still matters, and what else could deliver it? | [GO-01](objective.md) |
