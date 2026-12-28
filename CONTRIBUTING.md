@@ -8,6 +8,12 @@ Fork the repository with the upstream `beta` branch available. Create a topic br
 
 Complete the template and request maintainer review. Address feedback on the same branch. Maintainers check the latest revision against the [review instructions](AGENTS.md) and record their decision before merging. Use the [private reporting process](SECURITY.md) for suspected security issues.
 
+## Changelog and review
+
+Compare the whole PR against [Unreleased](CHANGELOG.md#unreleased) after the last edit. Cover every change affecting users or contributors, including defaults, consent, version selection, updates, removal and review requirements. Explain who is affected and what they need to do. Link the instructions and identify any limits on testing or availability. Keep proposed releases clearly labeled. For internal changes with no observable effect, explain the omission in the PR.
+
+During solo maintenance, only `teichfeld` may decide and personally merge into `beta`, including for their own PRs. Require a fresh independent agent review and passing source validation for the proposed merge before deciding. Record the separate founder review, exact revisions, decision and absence of a second human reviewer. Recheck after any base or head change. Wait if either check is missing or findings remain unresolved. A checklist cannot authorize a merge.
+
 ## Contribute a decision hint
 
 Submit one reusable decision method and a matching row in the [governance index](governance/README.md) through a topic branch and pull request. Copy the structure of [EQ-01](governance/equipment.md). Keep each index and hint under 1,000 lines, ideally short enough to scan on one screen. Split growing indexes by topic.

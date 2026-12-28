@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+The [one-prompt setup](README.md#agent-bootstrap) requests guidance for this chat. The default is the latest published stable version when available. Beta requires explicit opt-in. Exact versions use tags such as `release/v0.1.0`. If a version is missing or withdrawn, stop and explain the options. [Updates and removal](UPDATES.md) remain under user control.
+
+The [contributor checklist](CONTRIBUTING.md#changelog-and-review) adds a changelog check and describes who can merge during solo maintenance.
+
 Optional guidance now covers focused follow-ups, detail on request and the limits of proxy measures. Three regression cases check these behaviors.
 
 The optional governance index adds checks for objectives, feasibility, constraint continuity and intervention size. Worked examples now live in [reviewer materials](evaluations/worked-examples.md). The core is unchanged by these additions.
