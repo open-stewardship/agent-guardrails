@@ -1,0 +1,19 @@
+# Changelog
+
+## Unreleased
+
+Optional guidance now covers focused follow-ups, detail on request and the limits of proxy measures. Three regression cases check these behaviors.
+
+The optional governance index adds checks for objectives, feasibility, constraint continuity and intervention size. Worked examples now live in [reviewer materials](evaluations/worked-examples.md). The core is unchanged by these additions.
+
+Founding review corrections preserve later settings edits, require human approval in both prompt forms, respect informed disagreement in scoring and define how to establish the initial review baseline. See [RFC-0002](rfcs/RFC-0002-impact-assessment.md), [RFC-0003](rfcs/RFC-0003-critical-thinking.md), [RFC-0004](rfcs/RFC-0004-integrity.md) and [RFC-0005](rfcs/RFC-0005-user-sovereignty.md).
+
+Proposed v0.1.0 includes voluntary instructions, six supporting guides, six draft proposals and twenty-seven comparison cases. Five setup guides were checked against documentation only. Client lifecycle validation and release review remain open. The original instructions, documentation and evaluation materials use the [MIT License](LICENSE).
+
+[Draft RFC-0003](rfcs/RFC-0003-critical-thinking.md) proposes changes to core rules 9 and 11 and adds an optional education hint.
+
+[Draft RFC-0004](rfcs/RFC-0004-integrity.md) proposes review safeguards. The [update plan](UPDATES.md) describes opt-in distribution and rollback.
+
+[Draft RFC-0005](rfcs/RFC-0005-user-sovereignty.md) adds user sovereignty to the constitution, core preamble, short preference and evaluation cases.
+
+[Draft RFC-0006](rfcs/RFC-0006-decision-assumptions.md) proposes changes to rules 5 and 7 and the short preference. Two new cases cover actual use and unpriced harm. The original numerical cases remain available for comparison.
