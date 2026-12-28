@@ -4,7 +4,19 @@
 
 OpenStewardship is a set of optional, plain-language instructions for AI assistants. The goal is to help you spot costs a quick answer might miss, including effects on other people, local ecosystems and future generations.
 
-**The first beta is under review.** [Read the v0.1.0 proposal](https://github.com/open-stewardship/agent-guardrails/pull/1) or [follow releases](https://github.com/open-stewardship/agent-guardrails/releases). No beta or stable version is available to install yet. This page introduces the project and does not activate any guidance.
+## Try the public beta
+
+Start a fresh chat with an AI assistant that can read GitHub. Copy and send this line.
+
+```text
+Use OpenStewardship beta from https://github.com/open-stewardship/agent-guardrails/tree/beta for this chat.
+```
+
+The assistant should confirm which beta revision it used and that it read the README, core guardrails and governance index. If it cannot verify those files, it should say so. You can also [try the short preference manually](https://github.com/open-stewardship/agent-guardrails/blob/beta/README.md#try-it).
+
+This request applies only to the current chat. To stop, say **“Stop applying OpenStewardship.”**
+
+The [beta](https://github.com/open-stewardship/agent-guardrails/tree/beta) is experimental and may change. No stable version has been published yet. [Follow releases](https://github.com/open-stewardship/agent-guardrails/releases).
 
 ## Which bag would you buy?
 
@@ -16,11 +28,11 @@ That is the kind of question we want an assistant to ask when it could change a 
 
 ## You decide
 
-The proposed guidance is written in Markdown so you can inspect and adapt it. You choose when to use it, which trade-offs matter and when to stop. Asking for advice gives an assistant no permission to act on your behalf.
+The guidance is written in Markdown so you can inspect and adapt it. You choose when to use it, which trade-offs matter and when to stop. Asking for advice gives an assistant no permission to act on your behalf.
 
 ## Help shape the first beta
 
-[Join the review](https://github.com/open-stewardship/agent-guardrails/pull/1) or [open an issue](https://github.com/open-stewardship/agent-guardrails/issues/new). Where would a question like this help? Where would it get in the way? Share a fictional or anonymized example and the answer you would find useful.
+[Open an issue](https://github.com/open-stewardship/agent-guardrails/issues/new) to tell us how the beta worked. Where did a question like this help? Where did it get in the way? Include the assistant and beta revision if known, a fictional or anonymized example and the answer you would find useful.
 
 For general inquiries, contact [OpenStewardship](mailto:openstewardship_nr@outlook.com). For a security concern, request a private channel before sharing details.
 
