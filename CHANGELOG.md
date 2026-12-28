@@ -2,11 +2,15 @@
 
 ## Unreleased
 
-### v0.1.0-beta.1
+### v0.2.0-beta.1
 
-First numbered beta package, following the unnumbered beta at `67b4313`. The core document remains v0.1.0 (draft).
+This experimental package follows the unnumbered beta at `67b4313` and supersedes the unmerged v0.1.0-beta.1 proposal. The core document remains v0.1.0 (draft).
 
 The optional [governance index](governance/README.md#follow-clues-in-the-request) connects recurring problems to the user's goal, existing resources and frequency of need. It encourages a brief comparison and respects a decision to move on. The core is unchanged. A [follow-up trial](evaluations/capacity-follow-up.md) is available for testing. Live results are pending.
+
+The index also distinguishes the place a recommendation concerns from the user’s apparent location. It preserves stated travel times and asks for a general area only when needed. The follow-up trial includes travel, privacy and confirmed destinations.
+
+The [beta prompt](README.md#use-openstewardship-in-a-chat) now points to a consolidated Markdown file. It includes the optional hints and stops on incomplete retrieval. See [client trials](evaluations/beta-activation.md) and [issue #3](https://github.com/open-stewardship/agent-guardrails/issues/3).
 
 ### Earlier founding changes
 

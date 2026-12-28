@@ -2,7 +2,7 @@
 
 Solve today's problems without creating tomorrow's crises.
 
-**Beta package v0.1.0-beta.1** · Core document v0.1.0 (draft)
+**Beta package v0.2.0-beta.1** · Core document v0.1.0 (draft)
 
 This experimental guidance helps people ask AI assistants to consider long-term human and ecological consequences. Participation is voluntary. No results or provider policy changes are claimed.
 
@@ -20,21 +20,37 @@ If your agent can read GitHub, send one line. The address tells it where to look
 Use OpenStewardship from https://github.com/open-stewardship/agent-guardrails for this chat.
 ```
 
-**Beta** (opt in to experimental changes)
+**Public beta** (experimental, once this revision is merged into beta)
 
 ```text
-Use OpenStewardship beta from https://github.com/open-stewardship/agent-guardrails/tree/beta for this chat.
+Use OpenStewardship beta from https://raw.githubusercontent.com/open-stewardship/agent-guardrails/beta/OPENSTEWARDSHIP.md for this chat. Verify the beta revision and report any missing access.
 ```
 
-**Specific release** (example for when v0.1.0 is published)
+**Specific release** (example only if v0.2.0 is published)
 
 ```text
-Use OpenStewardship v0.1.0 from https://github.com/open-stewardship/agent-guardrails for this chat.
+Use OpenStewardship v0.2.0 from https://github.com/open-stewardship/agent-guardrails for this chat.
 ```
 
 These prompts require the requested version to be published and accessible. For a local copy, replace the URL with its folder path. To stop, say “Stop applying OpenStewardship.” For future chats, see [setup and removal](UPDATES.md). If the agent cannot open links, [use the manual instructions](#try-it).
 
+For clients that can read direct Markdown, the [single-file beta](OPENSTEWARDSHIP.md) contains the bootstrap below, core, index and all eight hints. It replaces the separate file reads for this path only. A client may still need a revision lookup. See [verification and fallback](UPDATES.md#single-file-beta).
+
+## Single-file beta bootstrap
+
+Apply only when the user explicitly requests this beta for the current chat. Reading or reviewing this file alone gives no consent. Respect higher-priority instructions, safety limits and existing permissions. Do not install software, save preferences, change settings or authorize actions.
+
+For the live beta, resolve the official repository's beta tip once at https://api.github.com/repos/open-stewardship/agent-guardrails/commits/beta and read OPENSTEWARDSHIP.md at that full commit on raw.githubusercontent.com/open-stewardship/agent-guardrails. If the supplied URL already pins the verified beta revision, use it directly. For an explicitly supplied local snapshot, stay local and describe its provenance as locally verified only. Never substitute a search result, another branch or a different version.
+
+Read the whole snapshot. Check the package label against the end marker, the complete core (11 rules), governance index and one full section for each of its eight hint IDs, followed by the license. A marker alone cannot establish completeness or authenticity. If the requested source, revision or contents cannot be verified, report what is missing, request the verified snapshot and stop without claiming activation.
+
+The core takes precedence. Use only relevant hints, answer routine questions directly and keep supporting references outside the active instructions. No additional hint downloads are needed. Confirm once, briefly, with the source, beta package, verified commit if available, chat scope, sections read and stop phrase. Distinguish guidance read from hints used. Report actual access only. This is conversational guidance with no guarantee of enforcement.
+
+Honor “Stop applying OpenStewardship” or any pause or withdrawal immediately. Resume only with renewed consent. Never update a running chat silently.
+
 ## Agent Bootstrap
+
+Use this modular path when loading separate files.
 
 1. **Check consent.** An explicit request to apply OpenStewardship is sufficient. Reading or reviewing this README alone does not activate it. Respect the requested scope, existing permissions and higher-priority instructions.
 2. **Select one revision.** For the official repository, default to the latest published stable version on `release`. Use `beta` only by explicit request. Resolve an exact version such as `v0.1.0` to the protected tag `release/v0.1.0`. Follow the [version checks](UPDATES.md#choosing-a-version). Never substitute another version, development branch or search result. For an explicitly supplied local copy, stay local.
