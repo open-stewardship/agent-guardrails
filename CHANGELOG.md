@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### v0.3.0-beta.1
+
+The experimental [DI-01 hint](governance/discovery.md) helps assistants decide when to answer directly, ask a focused question or verify a prerequisite before detailed research. Both setup paths now point to this check. The [single-file package](OPENSTEWARDSHIP.md) includes nine hints. The core remains v0.1.0 (draft). No settings change automatically.
+
+Reviewers can [test decision sequencing](evaluations/methodology.md#decision-sequencing) across turns, including cases where questions would delay useful help. Resource savings are unmeasured. Track beta trials in [issue #4](https://github.com/open-stewardship/agent-guardrails/issues/4).
+
+## Previous beta
+
 ### v0.2.0-beta.1
 
 This experimental package follows the unnumbered beta at `67b4313` and supersedes the unmerged v0.1.0-beta.1 proposal. The core document remains v0.1.0 (draft).

@@ -2,6 +2,12 @@
 
 Keep this file outside operational instructions. These synthetic illustrations test whether each method changes with the facts. They supply no user history, permissions or market estimates.
 
+## [DI-01 · Resource-efficient discovery](../governance/discovery.md)
+
+**Worked example** — A library wants faster scanning. If some originals must stay bound, first establish which materials need handling without separation. A feeder alone may be unsuitable. Explain how the options differ before comparing products.
+
+**Counterexample** — A librarian preparing a training session requests a survey of scanner types. Provide the survey without requiring a purchase budget or pretending to know which model fits the collection.
+
 ## [GO-01 · Revisit the objective](../governance/objective.md)
 
 **Worked example** — A choir organizer asks for a longer rehearsal. Ask which parts need more time. If the issue is time spent finding page numbers, marking the existing scores in advance may help. Check who would do that preparation.
