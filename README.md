@@ -9,10 +9,10 @@ OpenStewardship is a set of optional, plain-language instructions for AI assista
 Start a fresh chat with an AI assistant that can read GitHub. Copy and send this line.
 
 ```text
-Use OpenStewardship beta from https://github.com/open-stewardship/agent-guardrails/tree/beta for this chat.
+Use OpenStewardship beta from https://raw.githubusercontent.com/open-stewardship/agent-guardrails/beta/OPENSTEWARDSHIP.md for this chat. Verify the beta revision and report any missing access.
 ```
 
-The assistant should confirm which beta revision it used and that it read the README, core guardrails and governance index. If it cannot verify those files, it should say so. You can also [try the short preference manually](https://github.com/open-stewardship/agent-guardrails/blob/beta/README.md#try-it).
+The [single Markdown file](https://github.com/open-stewardship/agent-guardrails/blob/beta/OPENSTEWARDSHIP.md) includes the core guardrails, governance index and all eight hints. Look for the package version, verified commit and sections read. If the assistant cannot verify the file or revision, treat activation as incomplete. You can also [try the short preference manually](https://github.com/open-stewardship/agent-guardrails/blob/beta/README.md#try-it).
 
 This request applies only to the current chat. To stop, say **“Stop applying OpenStewardship.”**
 
