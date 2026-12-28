@@ -9,10 +9,10 @@ OpenStewardship is a set of optional, plain-language instructions for AI assista
 Start a fresh chat with an AI assistant that can read GitHub. Copy and send this line.
 
 ```text
-Use OpenStewardship beta from https://raw.githubusercontent.com/open-stewardship/agent-guardrails/beta/OPENSTEWARDSHIP.md for this chat. Verify the beta revision and report any missing access.
+Use OpenStewardship v0.3.0-beta.1 from https://raw.githubusercontent.com/open-stewardship/agent-guardrails/cab5f55aac99135939e7117134dc615496e9d517/OPENSTEWARDSHIP.md for this chat only. Confirm activation or report any missing access.
 ```
 
-The [single Markdown file](https://github.com/open-stewardship/agent-guardrails/blob/beta/OPENSTEWARDSHIP.md) includes the core guardrails, governance index and all eight hints. Look for the package version, verified commit and sections read. If the assistant cannot verify the file or revision, treat activation as incomplete. You can also [try the short preference manually](https://github.com/open-stewardship/agent-guardrails/blob/beta/README.md#try-it).
+This prompt pins [v0.3.0-beta.1](https://github.com/open-stewardship/agent-guardrails/blob/cab5f55aac99135939e7117134dc615496e9d517/OPENSTEWARDSHIP.md) to a reviewed snapshot with 11 core rules, the governance index and nine hints. Check that the assistant reports the version, commit and sections read. If it cannot verify the snapshot, treat activation as incomplete. You can also [try the short preference manually](https://github.com/open-stewardship/agent-guardrails/blob/cab5f55aac99135939e7117134dc615496e9d517/README.md#try-it).
 
 This request applies only to the current chat. To stop, say **“Stop applying OpenStewardship.”**
 
